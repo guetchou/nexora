@@ -1,0 +1,22 @@
+✅ NEXORA - DOCKER COMPOSE OPÉRATIONNEL
+
+Tous les services sont démarrés et fonctionnels:
+
+✅ MySQL (MariaDB) - Port 3307
+✅ Backend FastAPI - Port 8006  
+✅ Frontend Next.js - Port 3000
+
+URLs:
+- Frontend: http://localhost:3000
+- Backend API: http://localhost:8006
+- API Docs: http://localhost:8006/docs
+- Health: http://localhost:8006/health
+
+Commandes:
+- Voir les logs: docker compose logs -f
+- Arrêter: docker compose down
+- Redémarrer: docker compose restart
+- État: docker compose ps
+
+Le projet NEXORA est maintenant complètement opérationnel ! 🎉
+

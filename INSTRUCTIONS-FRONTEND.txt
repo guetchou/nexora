@@ -1,0 +1,31 @@
+INSTRUCTIONS POUR DÉMARRER LE FRONTEND
+
+pnpm est installé. Pour démarrer le frontend:
+
+1. Charger pnpm dans le PATH:
+   export PNPM_HOME="/root/.local/share/pnpm"
+   export PATH="$PNPM_HOME:$PATH"
+
+2. Aller dans le dossier frontend:
+   cd /opt/frappe_docker/nexora/frontend
+
+3. Installer les dépendances:
+   pnpm install
+
+4. Démarrer le serveur:
+   pnpm run dev
+
+OU utiliser npm directement (si pnpm pose problème):
+
+   cd /opt/frappe_docker/nexora/frontend
+   rm -rf node_modules .next
+   npm install --legacy-peer-deps
+   npm run dev
+
+OU utiliser Docker (plus simple):
+
+   cd /opt/frappe_docker/nexora
+   docker compose up frontend
+
+Le frontend sera accessible sur: http://localhost:3000
+

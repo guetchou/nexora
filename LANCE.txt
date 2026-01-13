@@ -1,0 +1,25 @@
+COMMANDES À EXÉCUTER:
+
+1. Installer pip:
+   sudo apt install python3-pip
+
+2. Installer dépendances backend:
+   cd /opt/frappe_docker/nexora/backend
+   pip3 install fastapi uvicorn sqlalchemy pymysql cryptography pydantic pydantic-settings python-dotenv python-multipart
+
+3. Démarrer backend:
+   cd /opt/frappe_docker/nexora/backend
+   python3 dev.py
+
+4. Dans un autre terminal, installer frontend:
+   cd /opt/frappe_docker/nexora/frontend
+   npm install
+
+5. Démarrer frontend:
+   npm run dev
+
+URLs:
+- Frontend: http://localhost:3000
+- Backend: http://localhost:8006
+- API Docs: http://localhost:8006/docs
+

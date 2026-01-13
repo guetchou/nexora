@@ -1,0 +1,18 @@
+✅ BACKEND NEXORA - OPÉRATIONNEL
+
+URLs disponibles:
+- API: http://localhost:8006
+- Health: http://localhost:8006/health
+- Documentation: http://localhost:8006/docs
+
+Pour démarrer le backend:
+cd /opt/frappe_docker/nexora/backend
+python3 dev.py
+
+Pour le frontend (problème réseau npm pour l'instant):
+cd /opt/frappe_docker/nexora/frontend
+npm install
+npm run dev
+
+Le backend fonctionne avec SQLite (fichier: backend/nexora.db)
+
